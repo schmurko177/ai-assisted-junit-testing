@@ -1,5 +1,10 @@
 # AI-Assisted JUnit Testing
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-testing-25A162?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-build-C71A36?style=flat-square)
+![AI assisted](https://img.shields.io/badge/AI--assisted-case--study-2563eb?style=flat-square)
+
 Portfolio case study based on a Java/JPA university assignment: generate unit tests with one AI prompt, review the output, and organize the result into a runnable Maven test suite.
 
 ## Project Idea
