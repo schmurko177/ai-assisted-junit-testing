@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.class
+*.log
+*.zip
+*.docx
+*.html
+*.download
+*_files/
+tmp/
